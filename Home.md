@@ -8,4 +8,4 @@ Thingspeak allows up to 8 fields to be written in a channel, so you can log mult
 
 A comment at the head of the script provides an example of how to get it to launch automatically when the Pi boots.
 
-This is my first use of both Python and Raspberry Pi, so don't expect much.
+This is my first use of both Python and Raspberry Pi, so moderate your expectations accordingly.
