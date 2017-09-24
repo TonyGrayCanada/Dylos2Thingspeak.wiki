@@ -2,6 +2,10 @@ Welcome to the Dylos2Thingspeak.
 
 I have written a small Python script that reads values from a Dylos 1100 air quality monitor via a USB to Serial cable to a Raspberry Pi, then transmits the values to Thingspeak.
 
+https://www.amazon.ca/gp/aw/ya/ref=yo_ii_bia_view?ie=UTF8&ac=bia&reorder_params=B00QUZY4UG%2C701-8370096-7605014
+
+https://www.amazon.ca/gp/aw/d/B01CCF6V3A/ref=yo_ii_img?ie=UTF8&psc=1
+
 The script logs any exceptions and does retries, so there is some very limited error recovery.
 
 Thingspeak allows up to 8 fields to be written in a channel, so you can log multiple Dylos devices from multiple Pis by using an offset parameter when you launch the script.
