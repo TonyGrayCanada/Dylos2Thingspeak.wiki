@@ -2,6 +2,8 @@ Welcome to the Dylos2Thingspeak.
 
 I have written a small Python script that reads values from a Dylos 1100 air quality monitor via a USB to Serial cable to a Raspberry Pi, then transmits the values to Thingspeak.
 
+http://www.dylosproducts.com/dcproairqumo.html
+
 https://www.amazon.ca/gp/aw/d/B01CCF6V3A/ref=yo_ii_img?ie=UTF8&psc=1
 
 https://www.amazon.ca/gp/aw/d/B00QUZY4UG/ref=yo_ii_img?ie=UTF8&psc=1
