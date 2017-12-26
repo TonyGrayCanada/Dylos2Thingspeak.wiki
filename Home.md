@@ -20,4 +20,4 @@ This is my first use of both Python and Raspberry Pi, so moderate your expectati
 
 I have just returned to find that several days of data were lost from one of my units because the USB port changed.  This is likely because the serial cable fell off of the Dylos and I just plugged it back in.  It would be nice if the script would 
 1. Save up uncommunicated data in a local file so it wouldn't be lost (wouldn't have helped here)
-1. Check for the presence of ttyusb devices 1,2 and 3 if ttyusb isn't responding.
+1. Check for the presence of ttyusb devices 1,2 and 3 if ttyusb0 isn't responding.
